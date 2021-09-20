@@ -12,5 +12,5 @@
 * Steam https://store.steampowered.com/
 * Epic Games https://www.epicgames.com/
 * Origin https://www.origin.com/
-* GOG 
+* GOG https://www.gog.com/
 
