@@ -5,8 +5,8 @@
 * XBox Series X https://www.xbox.com/en-US/consoles/xbox-series-x
 * Switch https://www.nintendo.com/switch/
 * PC
-* iOS
-* Android
+* iOS https://www.apple.com/ios/
+* Android https://www.android.com/
 
 # Software Platforms
 * Steam https://store.steampowered.com/
